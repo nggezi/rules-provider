@@ -1,6 +1,5 @@
 payload:
 # 手动添加
-  - DOMAIN-SUFFIX,gh-proxy.com
   - DOMAIN-SUFFIX,doh.pub
   - DOMAIN-SUFFIX,dns.alidns.com
   - DOMAIN-SUFFIX,nexuscloud.xyz
