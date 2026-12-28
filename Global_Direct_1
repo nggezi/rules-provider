@@ -1,5 +1,6 @@
 payload:
 # 手动添加
+  - DOMAIN-SUFFIX,ip138.com
   - DOMAIN-SUFFIX,doh.pub
   - DOMAIN-SUFFIX,dns.alidns.com
   - DOMAIN-SUFFIX,nexuscloud.xyz
